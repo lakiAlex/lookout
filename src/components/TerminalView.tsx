@@ -225,6 +225,9 @@ export function TerminalView(props: TerminalViewProps) {
       // The background is transparent so the terminal shows the same color as the top bar.
       allowTransparency: true,
       theme: terminalColors(props.colorTheme, props.theme),
+      // Links programs print with OSC 8, as Claude Code does. Without a handler xterm asks with
+      // confirm() and opens them with window.open(), and the webview does nothing with either.
+      linkHandler: { activate: (_event, uri) => void openUrl(uri) },
     });
     const fit = new FitAddon();
     const search = new SearchAddon();
