@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<clipPath id="sq"><rect width="1024" height="1024" rx="229"/></clipPath>
+<filter id="rimBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#2a0a3a" flood-opacity=".35"/></filter>
+<filter id="softWhite" x="-30%" y="-30%" width="160%" height="170%">
+  <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2a0a3a" flood-opacity=".3" result="drop"/>
+  <feOffset in="SourceAlpha" dy="-16" result="up"/><feComposite in="SourceAlpha" in2="up" operator="out" result="be"/>
+  <feGaussianBlur in="be" stdDeviation="12" result="beb"/>
+  <feFlood flood-color="var(--shade, #c86ad8)" flood-opacity=".45"/><feComposite in2="beb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="shade"/>
+  <feMerge><feMergeNode in="drop"/><feMergeNode in="shade"/></feMerge>
+</filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6ddff"/><stop offset="1" stop-color="#9c7bff"/></linearGradient>
+<filter id="cat" x="-30%" y="-30%" width="160%" height="170%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="b"/><feOffset in="b" dy="16" result="ob"/>
+  <feFlood flood-color="#2a0a3a" flood-opacity=".35"/><feComposite in2="ob" operator="in" result="drop"/>
+  <feOffset in="SourceAlpha" dx="18" dy="-20" result="sh"/><feComposite in="SourceAlpha" in2="sh" operator="out" result="edge"/>
+  <feGaussianBlur in="edge" stdDeviation="14" result="eb"/>
+  <feFlood flood-color="#8f6bff" flood-opacity=".9"/><feComposite in2="eb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="light"/>
+  <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="light"/></feMerge>
+</filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/><path d="M 296 776 C 262 650 272 476 336 362 L 360 262 Q 370 236 390 254 L 448 314 Q 512 300 576 314 L 634 254 Q 654 236 664 262 L 688 362 C 752 476 762 650 728 776 Q 714 830 648 830 L 376 830 Q 310 830 296 776 Z" fill="#0d0a14" filter="url(#cat)"/>
+<ellipse cx="428" cy="566" rx="52" ry="70" fill="#fff"/><circle cx="456" cy="580" r="30" fill="#0b0712"/><circle cx="445.5" cy="568" r="8.4" fill="#fff"/><ellipse cx="596" cy="566" rx="52" ry="70" fill="#fff"/><circle cx="624" cy="580" r="30" fill="#0b0712"/><circle cx="613.5" cy="568" r="8.4" fill="#fff"/>
+<rect x="10" y="10" width="1004" height="1004" rx="219" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="10" filter="url(#rimBlur)"/>
+</svg>

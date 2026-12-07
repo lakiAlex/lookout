@@ -167,7 +167,7 @@ cargo test
 | `src/components/` | Terminal, editor, diff view, panels, menus, dialogs |
 | `src/lib/` | Themes, settings, the split layout |
 | `patches/` | A fix for xterm.js's WebGL renderer, applied by pnpm |
-| `src-tauri/icons/` | App icon. `build-icon.sh` rebuilds the macOS 26 icon. |
+| `src-tauri/icons/` | App icon. `icon.svg` is the artwork and `build-icon.sh` rebuilds every icon file from it. |
 
 ## Data
 
