@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/title-dark.png">
-  <img src="docs/title-light.png" width="174" height="44" alt="Lookout">
-</picture>
+<h1><img src="docs/icon.png" width="44" height="44" align="center" alt=""> Lookout</h1>
 
 Lookout is an extremely snappy, lightweight, open-source terminal for macOS built for Claude Code. Use Claude in the terminal with a VS Code-style file explorer, search, git and editor, and pick any element on your screen, in any app, to send straight to Claude.
 
